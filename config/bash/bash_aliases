@@ -1,0 +1,20 @@
+# cd
+alias cdp='cd ~/Projects'
+alias cdd='cd ~/dotfiles'
+alias cdn='cd ~/dotfiles/config/nvim'
+
+# ls
+alias ls='ls -1 --color=auto --group-directories-first'
+alias la='ls -A'
+alias ll='ls -alFh'
+alias lt='tree'
+
+# kitten
+alias ic='kitten icat'
+
+# vi
+alias vi='nvim'
+
+# shutdown
+alias bye='shutdown -h now'
+alias brb='shutdown -r now'
