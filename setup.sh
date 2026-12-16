@@ -88,3 +88,6 @@ ln -sfn "${CONFIG_DIR}/nvim" "$HOME/.config/nvim"
 ln -sfn "${CONFIG_DIR}/starship/starship.toml" "$HOME/.config/starship.toml"
 
 mkdir -p "$HOME/Projects"
+
+# complete
+kitty --start-as maximized
