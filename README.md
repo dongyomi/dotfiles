@@ -59,17 +59,21 @@ chmod +x setup.sh && ./setup.sh
 
 ### Manual Setup
 
-1. telescope.nvim
+1. vimium
 
-  Build the dependency plugin to enable fast fuzzy finding.
+   Install the vimium plugin from the chrome web store.
+
+2. telescope.nvim
+
+   Build the dependency plugin to enable fast fuzzy finding.
 
 ```
 make -C ~/.local/share/nvim/site/pack/core/opt/telescope-fzf-native.nvim/
 ```
 
-2. markdown-preview.nvim
+3. markdown-preview.nvim
 
-  Run the following command in nvim to complete the plugin installation.
+   Run the following command **in nvim** to complete the plugin installation.
 
 ```
 :call mkdp#util#install()
